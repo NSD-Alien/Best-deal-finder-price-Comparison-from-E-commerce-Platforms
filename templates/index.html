@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Dekhodeals{% endblock %}
+
+{% block content %}
+
+{% comment %}
+{% include 'search/search_bar.html' %}
+{% include 'search/most_weekly_searches.html' %}
+{% include 'products/featured_products.html' %}
+{% include 'search/recent_searches.html' %}
+{% include 'shops/shops_overview.html' %}
+{% endcomment %}
+{% include 'search/search_form.html' %}
+
+{% include 'products/featured_products.html' %}
+{% include 'shops/featured_shops.html' %}
+
+<div class="px-4 sm:px-6 lg:px-8 py-6">
+    <div class="mb-4">
+        <h2 class="text-2xl font-bold text-gray-900">Shops Review</h2>
+    </div>
+
+    <div class="grid grid-cols-2 gap-8">
+        {% for shop in shops %}
+            <a href="{% url 'shops:shop_detail' shop.slug %}" class="bg-white rounded-lg shadow hover:shadow-md p-6">
+                <h3 class="text-xl font-semibold text-gray-900 hover:text-blue-600">{{ shop.name }}</h3>
+            </a>
+        {% endfor %}
+    </div>
+    
+    <div class="text-center mt-12">
+        <a href="{% url 'shops:shops' %}" class="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700">
+            View all shops
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+        </a>
+    </div>
+</div>
+
+{% endblock content %}

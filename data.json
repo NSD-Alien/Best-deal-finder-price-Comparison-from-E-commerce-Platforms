@@ -1,0 +1,49 @@
+[
+{
+  "model": "sessions.session",
+  "pk": "a2xqaqjwzjtsm3u8lgy5ffyf0hqusk4o",
+  "fields": {
+    "session_data": ".eJxVjEEOgjAQRe_StWk6MKVTl-45A-l0RosaSCisjHdXEha6_e-9_zJD2tYybFWXYRRzNmBOvxun_NBpB3JP0222eZ7WZWS7K_ag1faz6PNyuH8HJdXyrRkogDiK0ISIHaKLzl9zyz5IVkzSOa8USNsmsgIKgSMMBEgqgdm8P7TCNvY:1tIzhH:zIjLs4ys8N3x8rlMYAEhW-clPInXxY2knGOVE16SPWU",
+    "expire_date": "2024-12-19T00:26:23.912Z"
+  }
+},
+{
+  "model": "users.customuser",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$870000$6GFpHoA4EVuOlLXcDysNVw$US2JLMpj+PYpVHNb/G1wsk9KkOktXdfPfsbx++QL+io=",
+    "last_login": "2024-12-05T00:26:23.909Z",
+    "is_superuser": true,
+    "username": "nsd",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2024-12-05T00:25:56.049Z",
+    "full_name": "",
+    "gender": "N",
+    "user_type": "basic",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "search.search",
+  "pk": 1,
+  "fields": {
+    "query": "ddr4 ram",
+    "time": "2024-12-05T00:23:52.521Z",
+    "user": null
+  }
+},
+{
+  "model": "search.search",
+  "pk": 2,
+  "fields": {
+    "query": "ddr4 ram",
+    "time": "2024-12-05T00:35:48.561Z",
+    "user": 1
+  }
+}
+]
